@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>PharmTrack</title>
+  <link rel="stylesheet" href="login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <div class="logo-icon">🔗</div>
+      PharmTrack 
+    </div>
+    <button class="btn-primary" onclick="showLogin()">Get Started</button>
+  </nav>
+
+  <!-- Landing Page -->
+  <section class="hero" id="home">
+    <h1>Pharmaceutical Supply Chain Tracking</h1>
+    <p>
+      Secure drug inventory management and real-time batch tracking
+      from manufacturer to pharmacy
+    </p>
+
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="showLogin()">Sign In</button>
+      <button class="btn-secondary" onclick="showRegister()">Create Account</button>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="feature-card">
+      <div class="icon-circle">📦</div>
+      <h3>Batch Management</h3>
+      <p>Create and manage medicine batches with complete tracking</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon-circle">🔳</div>
+      <h3>QR Code System</h3>
+      <p>Automated QR code generation and easy verification</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon-circle">🛡️</div>
+      <h3>Status Tracking</h3>
+      <p>Real-time status updates from creation to delivery</p>
+    </div>
+  </section>
+
+  <!-- AUTH SECTION -->
+  <section class="auth-container" id="auth">
+
+    <!-- Login -->
+    <div class="auth-card" id="loginForm">
+      <h2>PharmTrack</h2>
+      <p>Sign in to your account</p>
+
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+
+      <button class="btn-primary full-btn">Sign In</button>
+
+      <p class="switch-text">
+        Don't have an account?
+        <span onclick="showRegister()">Sign up</span>
+      </p>
+
+      <button class="back-btn" onclick="goHome()">← Back to Home</button>
+    </div>
+
+    <!-- Register -->
+    <div class="auth-card" id="registerForm">
+      <h2>PharmTrack</h2>
+      <p>Create a new account</p>
+
+      <input type="text" placeholder="Full Name">
+      <input type="text" placeholder="Organization Name">
+      <input type="tel" placeholder="Phone Number">
+
+      <div class="radio-group">
+        <label><input type="radio" name="role"> Manufacturer</label>
+        <label><input type="radio" name="role"> Pharmacist</label>
+      </div>
+
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+
+      <button class="btn-primary full-btn">Sign Up</button>
+
+      <p class="switch-text">
+        Already have an account?
+        <span onclick="showLogin()">Sign in</span>
+      </p>
+
+      <button class="back-btn" onclick="goHome()">← Back to Home</button>
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
